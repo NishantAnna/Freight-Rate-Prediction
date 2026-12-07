@@ -1,0 +1,7 @@
+Model,Validation,MAE
+Random Forest,Jul-Aug,153.714
+Extra Trees,Jul-Aug,139.341
+Hist Gradient Boosting,Jul-Aug,133.824
+Random Forest,Sep-Oct,138.114
+Extra Trees,Sep-Oct,145.37
+Hist Gradient Boosting,Sep-Oct,138.676

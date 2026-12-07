@@ -1,0 +1,17 @@
+
+# Assessment datasets - do not publish
+data/
+
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment files
+.venv/
+venv/
+.env
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
